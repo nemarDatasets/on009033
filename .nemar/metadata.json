@@ -1,29 +1,73 @@
 {
   "version": "2.0",
-  "dataset_id": "on009033",
-  "source": "openneuro",
-  "source_id": "ds009033",
+  "pipeline_stage": "validated",
   "title": "EEG and hedonic responses to sonic-seasoning soundscapes",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Attila Pohlmann": {},
     "Felipe Reinoso-Carvalho": {},
     "Brayan Rodríguez": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009033.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009033",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009033",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "53.37 MB (94 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv",
+    ".wav",
+    ".yml"
+  ],
+  "description": "This dataset contains EEG recordings and hedonic (liking) ratings collected from 30 sessions in which participants listened to two sonic-seasoning soundscapes, a jungle and a deconstructed version. Each participant has a single combined EEG file with eyes-open and eyes-closed baselines followed by roughly 17 s exposures to each soundscape. Liking ratings and baseline-state survey items are in participants.tsv, and stimulus audio is included. Per-channel contact and EEG quality signals are provided, along with a processed EEGLAB-ready derivative of the two soundscape conditions.",
+  "methods_description": "EEG was recorded with an EMOTIV EPOC X headset (14 channels, 128 Hz, hardware bandpass only) and stored as EDF with logged contact and EEG quality channels. All participants completed four conditions in a fixed order: eyes-open baseline, eyes-closed baseline, jungle soundscape, deconstruct soundscape. Segment markers are in events.tsv. The baseline segments were advanced by a participant-controlled button, so their durations vary.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "sonic seasoning"
+    },
+    {
+      "term": "soundscapes"
+    },
+    {
+      "term": "hedonic response"
+    },
+    {
+      "term": "liking ratings"
+    },
+    {
+      "term": "EMOTIV EPOC X"
+    },
+    {
+      "term": "Electroencephalography"
+    }
+  ],
+  "source_hash": "6888c6832e54ae07598520b5f812ceb384e10ff1da282b5fb0cd5227a1a352a8"
 }
